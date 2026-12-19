@@ -10,9 +10,16 @@ https://codelabs.developers.google.com/companion-adk-beginner/instructions#0
 
 `uv pip install -r requirements.txt`
 
-
 `python app.py`
 > Then preview on 5000
+
+# Adding the key on .env
+
+create a new .env file
+`touch .env` or manually creating using the UI.
+
+paste inside the .env file 
+`GEMINI_API_KEY=[REPLACE_WITH_YOUR_KEY]`
 
 # AGY Troubleshooting
 
